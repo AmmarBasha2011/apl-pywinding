@@ -1,0 +1,20 @@
+{
+  "name": "pywinding",
+  "package": "pywinding",
+  "version": "1.0.0",
+  "title": "مكتبة pywinding — مكتبة pywinding للغة APL للغة APL",
+  "description": "مكتبة pywinding للغة APL. كلمات عربية للغة APL تلف حزمة pywinding.",
+  "entry": "pywinding_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pywinding"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pywinding"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pywinding"
+}
