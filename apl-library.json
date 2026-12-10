@@ -3,7 +3,7 @@
  "package": "pywinding",
  "version": "1.0.0",
  "title": "مكتبة pywinding للغة APL",
- "description": "مكتبة pywinding للغة APL. كلمات عربية للغة APL تلف حزمة pywinding.",
+ "description": "تصميم ملفات حثّ دقيقة بأسماء عربية: المجالات والاختبارات.",
  "entry": "pywinding_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
